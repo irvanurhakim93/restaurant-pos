@@ -1,0 +1,8 @@
+Tambahan : 
+- ambil sim id
+- nomor meja (ini nanti urusan atasan buat nge mapping)
+- jadi ketika dia memesan,langsung dapet detail sim id dan nomor mejanya yang dia pesan
+- tambahkan metode pembayaran tunai atau transfer,jika sudah bayar lakukan upload bukti pembayarannya
+- penambahan stock menu, biar terintegrasi ketika kehabisan stock
+- integrasi whatsapp notifikasi kepada petugas kantin tiap kali pemesanan masuk
+- jika ada transaksi misal dia memilih ayam geprek dengan harga 10000 pertama kali, maka kasih kode pembelian "10001"
