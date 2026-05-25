@@ -5,6 +5,7 @@ $orderId      = $_SESSION['order_id'] ?? null;
 $customerName = $_SESSION['customer_name'] ?? 'Anonim';
 $tableNumber  = $_SESSION['table_number'] ?? '??';
 $cart         = $_SESSION['cart'] ?? [];
+$token = 'TOKEN'; // ganti dengan token asli dari Fonnte
 
 error_log("DEBUG: Mulai proses upload bukti transfer");
 error_log("DEBUG: orderId = " . var_export($orderId, true));
